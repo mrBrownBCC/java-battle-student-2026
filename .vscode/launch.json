@@ -1,0 +1,13 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "App",
+            "request": "launch",
+            "mainClass": "javaJostle/app.background.App",
+            "projectName": "java-battle",
+            "preLaunchTask": "gradle compileRobots"
+        }
+    ]
+}
